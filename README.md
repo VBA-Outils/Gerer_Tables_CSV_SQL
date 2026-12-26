@@ -72,21 +72,25 @@ Ce contrat sert de **référence unique** pour toutes les opérations d’import
 ## 🚀 Démarrage rapide
 
 ### 1. Télécharger le fichier Excel  
-Récupérez `GererTables.xlsm` depuis le dépôt GitHub.
+Récupérez `Gérer Tables Modèle.xlsb` depuis le dépôt GitHub.
 
 ### 2. Activer les macros  
 Excel → Options → Centre de gestion de la confidentialité → Paramètres des macros.
 
-### 3. Définir vos tables  
-Dans l’onglet **`Contrat d'interface`**, définissez les colonnes et formats. Puis créez les feuilles qui vont contenir les données.
+### 3. Définir vos préférences
+Dans l'onglet **`Préférences`**, définissez vos paramètres par défaut (encodage, séparateur de lignes, etc).
 
-### 4. Importer un CSV  
-Menu → `Importer CSV` → Sélectionner le fichier → Choisir la table cible.
+### 4. Définir vos tables  
+Dans l’onglet **`Contrat d'interface`**, définissez les colonnes et formats. 
+Puis cliquez sur le bouton `Réactualiser / créer les tables` afin de créer les feuilles qui vont contenir les données.
 
-### 5. Exporter un CSV  
-Menu → `Exporter CSV` → Choisir la table → Sélectionner l’emplacement.
+### 5. Importer un CSV  
+Menu → `Gérer les tables` → Sélectionner la fonctionnalité `Importer un fichier CSV`→ Sélectionner le fichier → Choisir la table cible → Définir les options (encodage, fin de lignes, séparateur CSV, etc) → `Exécuter`.
 
-### 6. Générer du SQL  
+### 6. Exporter un CSV  
+Menu → `Gérer les tables` → Sélectionner la fonctionnalité `Exporter une table dans un fichier CSV`→ Sélectionner le fichier → Choisir la table cible → Définir les options (encodage, fin de lignes, séparateur CSV, etc) → `Exécuter`.
+
+### 7. Générer du SQL  
 Menu → `Exporter SQL` → Un fichier `.sql` est généré.
 
 ---
@@ -132,7 +136,7 @@ Cet onglet sert de base à la génération automatique des tables.
 
 Une fois le contrat d’interface complété :
 
-1. Cliquer sur le bouton **Réactualiser / créer des feuilles avec les tables**.
+1. Cliquer sur le bouton **`Réactualiser / créer des feuilles avec les tables`**.
 2. Le programme :
    - crée un **onglet par table** définie ;
    - insère un **tableau structuré** avec les colonnes du contrat ;
