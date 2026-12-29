@@ -182,3 +182,7 @@ Grâce à ce fonctionnement :
   - générer des requêtes SQL,
   - maintenir des relations entre tables.
 
+
+## Limitations connues
+
+Consultez les limitations connues.
